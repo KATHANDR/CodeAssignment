@@ -275,7 +275,7 @@ For support and questions:
 ---
 
 **Built with ❤️ using modern web technologies**
-UI Looks like:
+UI Looks like below:
 
 <img width="798" height="816" alt="image" src="https://github.com/user-attachments/assets/d35cec52-8507-438a-ab61-4c69347a7048" />
 
