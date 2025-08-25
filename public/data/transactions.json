@@ -1,0 +1,361 @@
+{
+  "transactions": [
+    {
+      "customerId": "C001",
+      "customerName": "Karthik Thandra",
+      "transactionId": "T001",
+      "amount": 925.50,
+      "date": "2025-01-15"
+    },
+    {
+      "customerId": "C001",
+      "customerName": "Karthik Thandra",
+      "transactionId": "T002",
+      "amount": 589.99,
+      "date": "2025-01-28"
+    },
+    {
+      "customerId": "C001",
+      "customerName": "Karthik Thandra",
+      "transactionId": "T003",
+      "amount": 1056.75,
+      "date": "2025-02-10"
+    },
+    {
+      "customerId": "C001",
+      "customerName": "Karthik Thandra",
+      "transactionId": "T004",
+      "amount": 9907.25,
+      "date": "2025-02-25"
+    },
+    {
+      "customerId": "C001",
+      "customerName": "Karthik Thandra",
+      "transactionId": "T005",
+      "amount": 2340.99,
+      "date": "2025-03-12"
+    },
+    {
+      "customerId": "C002",
+      "customerName": "Priya Patel",
+      "transactionId": "T006",
+      "amount": 45.50,
+      "date": "2025-01-05"
+    },
+    {
+      "customerId": "C002",
+      "customerName": "Priya Patel",
+      "transactionId": "T007",
+      "amount": 178.25,
+      "date": "2025-01-20"
+    },
+    {
+      "customerId": "C002",
+      "customerName": "Priya Patel",
+      "transactionId": "T008",
+      "amount": 92.75,
+      "date": "2025-02-08"
+    },
+    {
+      "customerId": "C002",
+      "customerName": "Priya Patel",
+      "transactionId": "T009",
+      "amount": 145.60,
+      "date": "2025-03-01"
+    },
+    {
+      "customerId": "C003",
+      "customerName": "Rahul Singh",
+      "transactionId": "T010",
+      "amount": 267.89,
+      "date": "2025-01-12"
+    },
+    {
+      "customerId": "C003",
+      "customerName": "Rahul Singh",
+      "transactionId": "T011",
+      "amount": 78.45,
+      "date": "2025-01-30"
+    },
+    {
+      "customerId": "C003",
+      "customerName": "Rahul Singh",
+      "transactionId": "T012",
+      "amount": 189.99,
+      "date": "2025-02-15"
+    },
+    {
+      "customerId": "C003",
+      "customerName": "Rahul Singh",
+      "transactionId": "T013",
+      "amount": 56.78,
+      "date": "2025-03-08"
+    },
+    {
+      "customerId": "C004",
+      "customerName": "Anjali Desai",
+      "transactionId": "T014",
+      "amount": 134.67,
+      "date": "2025-01-18"
+    },
+    {
+      "customerId": "C004",
+      "customerName": "Anjali Desai",
+      "transactionId": "T015",
+      "amount": 89.45,
+      "date": "2025-02-03"
+    },
+    {
+      "customerId": "C004",
+      "customerName": "Anjali Desai",
+      "transactionId": "T016",
+      "amount": 167.89,
+      "date": "2025-02-20"
+    },
+    {
+      "customerId": "C004",
+      "customerName": "Anjali Desai",
+      "transactionId": "T017",
+      "amount": 78.90,
+      "date": "2025-03-15"
+    },
+    {
+      "customerId": "C005",
+      "customerName": "Vikram Verma",
+      "transactionId": "T018",
+      "amount": 156.78,
+      "date": "2025-01-08"
+    },
+    {
+      "customerId": "C005",
+      "customerName": "Vikram Verma",
+      "transactionId": "T019",
+      "amount": 234.56,
+      "date": "2025-02-12"
+    },
+    {
+      "customerId": "C005",
+      "customerName": "Vikram Verma",
+      "transactionId": "T020",
+      "amount": 67.89,
+      "date": "2025-03-05"
+    },
+    {
+      "customerId": "C006",
+      "customerName": "Meera Kapoor",
+      "transactionId": "T021",
+      "amount": 123.45,
+      "date": "2025-01-25"
+    },
+    {
+      "customerId": "C006",
+      "customerName": "Meera Kapoor",
+      "transactionId": "T022",
+      "amount": 89.67,
+      "date": "2025-02-18"
+    },
+    {
+      "customerId": "C006",
+      "customerName": "Meera Kapoor",
+      "transactionId": "T023",
+      "amount": 178.90,
+      "date": "2025-03-10"
+    },
+    {
+      "customerId": "C006",
+      "customerName": "Meera Kapoor",
+      "transactionId": "T024",
+      "amount": 145.67,
+      "date": "2025-03-22"
+    },
+    {
+      "customerId": "C007",
+      "customerName": "Aditya Kumar",
+      "transactionId": "T025",
+      "amount": 267.34,
+      "date": "2025-01-14"
+    },
+    {
+      "customerId": "C007",
+      "customerName": "Aditya Kumar",
+      "transactionId": "T026",
+      "amount": 89.12,
+      "date": "2025-02-07"
+    },
+    {
+      "customerId": "C007",
+      "customerName": "Aditya Kumar",
+      "transactionId": "T027",
+      "amount": 156.78,
+      "date": "2025-03-18"
+    },
+    {
+      "customerId": "C008",
+      "customerName": "Zara Khan",
+      "transactionId": "T028",
+      "amount": 134.56,
+      "date": "2025-01-30"
+    },
+    {
+      "customerId": "C008",
+      "customerName": "Zara Khan",
+      "transactionId": "T029",
+      "amount": 78.90,
+      "date": "2025-02-25"
+    },
+    {
+      "customerId": "C008",
+      "customerName": "Zara Khan",
+      "transactionId": "T030",
+      "amount": 189.67,
+      "date": "2025-03-12"
+    },
+    {
+      "customerId": "C009",
+      "customerName": "Rohan Gupta",
+      "transactionId": "T031",
+      "amount": 156.78,
+      "date": "2025-01-22"
+    },
+    {
+      "customerId": "C009",
+      "customerName": "Rohan Gupta",
+      "transactionId": "T032",
+      "amount": 234.56,
+      "date": "2025-02-14"
+    },
+    {
+      "customerId": "C009",
+      "customerName": "Rohan Gupta",
+      "transactionId": "T033",
+      "amount": 67.89,
+      "date": "2025-03-08"
+    },
+    {
+      "customerId": "C010",
+      "customerName": "Kavya Reddy",
+      "transactionId": "T034",
+      "amount": 123.45,
+      "date": "2025-01-16"
+    },
+    {
+      "customerId": "C010",
+      "customerName": "Kavya Reddy",
+      "transactionId": "T035",
+      "amount": 89.67,
+      "date": "2025-02-28"
+    },
+    {
+      "customerId": "C010",
+      "customerName": "Kavya Reddy",
+      "transactionId": "T036",
+      "amount": 178.90,
+      "date": "2025-03-20"
+    },
+    {
+      "customerId": "C011",
+      "customerName": "Dev Malhotra",
+      "transactionId": "T037",
+      "amount": 267.34,
+      "date": "2025-01-09"
+    },
+    {
+      "customerId": "C011",
+      "customerName": "Dev Malhotra",
+      "transactionId": "T038",
+      "amount": 89.12,
+      "date": "2025-02-21"
+    },
+    {
+      "customerId": "C011",
+      "customerName": "Dev Malhotra",
+      "transactionId": "T039",
+      "amount": 156.78,
+      "date": "2025-03-14"
+    },
+    {
+      "customerId": "C012",
+      "customerName": "Ishita Joshi",
+      "transactionId": "T040",
+      "amount": 134.56,
+      "date": "2025-01-27"
+    },
+    {
+      "customerId": "C012",
+      "customerName": "Ishita Joshi",
+      "transactionId": "T041",
+      "amount": 78.90,
+      "date": "2025-02-16"
+    },
+    {
+      "customerId": "C012",
+      "customerName": "Ishita Joshi",
+      "transactionId": "T042",
+      "amount": 189.67,
+      "date": "2025-03-25"
+    },
+    {
+      "customerId": "C013",
+      "customerName": "Aryan Tiwari",
+      "transactionId": "T043",
+      "amount": 156.78,
+      "date": "2025-01-11"
+    },
+    {
+      "customerId": "C013",
+      "customerName": "Aryan Tiwari",
+      "transactionId": "T044",
+      "amount": 234.56,
+      "date": "2025-02-09"
+    },
+    {
+      "customerId": "C013",
+      "customerName": "Aryan Tiwari",
+      "transactionId": "T045",
+      "amount": 67.89,
+      "date": "2025-03-17"
+    },
+    {
+      "customerId": "C014",
+      "customerName": "Nisha Iyer",
+      "transactionId": "T046",
+      "amount": 123.45,
+      "date": "2025-01-19"
+    },
+    {
+      "customerId": "C014",
+      "customerName": "Nisha Iyer",
+      "transactionId": "T047",
+      "amount": 89.67,
+      "date": "2025-02-26"
+    },
+    {
+      "customerId": "C014",
+      "customerName": "Nisha Iyer",
+      "transactionId": "T048",
+      "amount": 178.90,
+      "date": "2025-03-23"
+    },
+    {
+      "customerId": "C015",
+      "customerName": "Krishna Menon",
+      "transactionId": "T049",
+      "amount": 267.34,
+      "date": "2025-01-13"
+    },
+    {
+      "customerId": "C015",
+      "customerName": "Krishna Menon",
+      "transactionId": "T050",
+      "amount": 89.12,
+      "date": "2025-02-19"
+    },
+    {
+      "customerId": "C015",
+      "customerName": "Krishna Menon",
+      "transactionId": "T051",
+      "amount": 156.78,
+      "date": "2025-03-11"
+    }
+  ]
+}
