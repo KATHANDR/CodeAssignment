@@ -34,11 +34,11 @@ app.get('/test', (req, res) => {
 });
 
 app.get('/simple', (req, res) => {
-  res.sendFile(path.join(__dirname, 'src', 'simple.html'));
+  res.sendFile(path.join(__dirname, 'src', 'rewards-basic.html'));
 });
 
 app.get('/working', (req, res) => {
-  res.sendFile(path.join(__dirname, 'src', 'working.html'));
+  res.sendFile(path.join(__dirname, 'src', 'rewards-dashboard.html'));
 });
 
 app.get('/data/transactions.json', async (req, res) => {
