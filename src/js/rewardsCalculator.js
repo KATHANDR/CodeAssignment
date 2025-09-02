@@ -1,4 +1,4 @@
-import logger from './logger.js';
+import logger from '../util/logger.js';
 
 const REWARD_CONSTANTS = {
   MIN_AMOUNT_FOR_POINTS: 50,

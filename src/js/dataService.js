@@ -1,4 +1,4 @@
-import logger from './logger.js';
+import logger from '../util/logger.js';
 
 const API_CONFIG = {
   BASE_URL: '/data',
