@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Rewards Program</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🏆 Customer Rewards Program</h1>
+            <p>Track customer transactions and calculate reward points</p>
+        </header>
+
+        <main class="main-content">
+            <section class="filters-section">
+                <div class="filter-group">
+                    <label for="customerSelect">Select Customer:</label>
+                    <select id="customerSelect" class="filter-select">
+                        <option value="">Loading customers...</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="monthSelect">Month:</label>
+                    <select id="monthSelect" class="filter-select">
+                        <option value="1">January</option>
+                        <option value="2">February</option>
+                        <option value="3">March</option>
+                        <option value="4">April</option>
+                        <option value="5">May</option>
+                        <option value="6">June</option>
+                        <option value="7">July</option>
+                        <option value="8">August</option>
+                        <option value="9">September</option>
+                        <option value="10">October</option>
+                        <option value="11">November</option>
+                        <option value="12">December</option>    
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="yearSelect">Year:</label>
+                    <select id="yearSelect" class="filter-select">
+                        <option value="2025">2025</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                        <option value="2021">2021</option>
+                    </select>
+                </div>
+            </section>
+
+            <div id="loadingSpinner" class="loading-spinner">
+                <div class="spinner"></div>
+                <p>Loading...</p>
+            </div>
+
+            <div id="errorContainer" class="error-container"></div>
+
+            <section id="customerInfo" class="customer-info"></section>
+
+            <section id="monthlyPointsContainer" class="monthly-points-section"></section>
+
+            <section id="transactionsContainer" class="transactions-section"></section>
+
+            <section id="paginationContainer" class="pagination-section"></section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Customer Rewards Program. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

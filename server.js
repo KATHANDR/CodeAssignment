@@ -14,7 +14,11 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.use(express.json());
-app.use(express.static(path.join(__dirname, 'public')));
+// Serve static files from src directory (CSS, JS)
+app.use(express.static(path.join(__dirname, 'src')));
+
+// Serve data files from public directory
+app.use('/data', express.static(path.join(__dirname, 'public', 'data')));
 
 app.use((req, res, next) => {
   logger.info(`${req.method} ${req.path}`);
@@ -22,19 +26,19 @@ app.use((req, res, next) => {
 });
 
 app.get('/', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'index.html'));
+  res.sendFile(path.join(__dirname, 'src', 'index.html'));
 });
 
 app.get('/test', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'test.html'));
+  res.sendFile(path.join(__dirname, 'src', 'test.html'));
 });
 
 app.get('/simple', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'simple.html'));
+  res.sendFile(path.join(__dirname, 'src', 'simple.html'));
 });
 
 app.get('/working', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'working.html'));
+  res.sendFile(path.join(__dirname, 'src', 'working.html'));
 });
 
 app.get('/data/transactions.json', async (req, res) => {
